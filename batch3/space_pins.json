@@ -1,0 +1,102 @@
+[
+ {
+  "id": "space_1",
+  "book": "space",
+  "kind": "page",
+  "title": "Saturn Could Float in Water!",
+  "desc": "Saturn is so light for its size that it could float in water. Every picture in our Space Coloring Book for Kids comes with a real space fact like this one: 50 planets, rockets and astronauts to color, for ages 4 to 8, one picture per page.",
+  "alt": "Space coloring page for kids: saturn floating in a bathtub with bubbles, with the fact: Saturn is so light for its size that it could float in water.",
+  "link": "SPACE_LINK",
+  "board": "Kids Coloring Books \u2014 Hala Coloring Adventures"
+ },
+ {
+  "id": "space_2",
+  "book": "space",
+  "kind": "page",
+  "title": "Astronaut Coloring Page for Kids",
+  "desc": "A space suit gives astronauts oxygen to breathe. Every picture in our Space Coloring Book for Kids comes with a real space fact like this one: 50 planets, rockets and astronauts to color, for ages 4 to 8, one picture per page.",
+  "alt": "Space coloring page for kids: an astronaut floating in space with planets and a rocket, with the fact: A space suit gives astronauts oxygen to breathe.",
+  "link": "SPACE_LINK",
+  "board": "Kids Coloring Books \u2014 Hala Coloring Adventures"
+ },
+ {
+  "id": "space_3",
+  "book": "space",
+  "kind": "page",
+  "title": "Rocket Launch Coloring Page",
+  "desc": "A rocket engine pushes hot gas out its back to move the rocket. Every picture in our Space Coloring Book for Kids comes with a real space fact like this one: 50 planets, rockets and astronauts to color, for ages 4 to 8, one picture per page.",
+  "alt": "Space coloring page for kids: a rocket lifting off from a launch pad by the trees, with the fact: A rocket engine pushes hot gas out its back to move the rocket.",
+  "link": "SPACE_LINK",
+  "board": "Kids Coloring Books \u2014 Hala Coloring Adventures"
+ },
+ {
+  "id": "space_4",
+  "book": "space",
+  "kind": "page",
+  "title": "Moon Walk Coloring Page",
+  "desc": "On the Moon, astronauts almost bounce when they walk. Every picture in our Space Coloring Book for Kids comes with a real space fact like this one: 50 planets, rockets and astronauts to color, for ages 4 to 8, one picture per page.",
+  "alt": "Space coloring page for kids: an astronaut walking on the moon next to a lunar lander, with the fact: On the Moon, astronauts almost bounce when they walk.",
+  "link": "SPACE_LINK",
+  "board": "Kids Coloring Books \u2014 Hala Coloring Adventures"
+ },
+ {
+  "id": "space_5",
+  "book": "space",
+  "kind": "page",
+  "title": "Saturn Coloring Page with a Real Fact",
+  "desc": "Saturn's rings are made of chunks of ice and rock. Every picture in our Space Coloring Book for Kids comes with a real space fact like this one: 50 planets, rockets and astronauts to color, for ages 4 to 8, one picture per page.",
+  "alt": "Space coloring page for kids: saturn with its rings, surrounded by stars, with the fact: Saturn's rings are made of chunks of ice and rock.",
+  "link": "SPACE_LINK",
+  "board": "Kids Coloring Books \u2014 Hala Coloring Adventures"
+ },
+ {
+  "id": "space_6",
+  "book": "space",
+  "kind": "page",
+  "title": "Space Station Coloring Page",
+  "desc": "The space station goes around Earth 16 times every day. Every picture in our Space Coloring Book for Kids comes with a real space fact like this one: 50 planets, rockets and astronauts to color, for ages 4 to 8, one picture per page.",
+  "alt": "Space coloring page for kids: the international space station above earth, with the fact: The space station goes around Earth 16 times every day.",
+  "link": "SPACE_LINK",
+  "board": "Kids Coloring Books \u2014 Hala Coloring Adventures"
+ },
+ {
+  "id": "space_7",
+  "book": "space",
+  "kind": "page",
+  "title": "Mars Rover Coloring Page",
+  "desc": "Robot rovers drive around Mars, taking pictures. Every picture in our Space Coloring Book for Kids comes with a real space fact like this one: 50 planets, rockets and astronauts to color, for ages 4 to 8, one picture per page.",
+  "alt": "Space coloring page for kids: a robot rover driving across rocky mars, with the fact: Robot rovers drive around Mars, taking pictures.",
+  "link": "SPACE_LINK",
+  "board": "Kids Coloring Books \u2014 Hala Coloring Adventures"
+ },
+ {
+  "id": "space_8",
+  "book": "space",
+  "kind": "page",
+  "title": "Jupiter's Great Red Spot Coloring Page",
+  "desc": "A giant storm on Jupiter is bigger than Earth. Every picture in our Space Coloring Book for Kids comes with a real space fact like this one: 50 planets, rockets and astronauts to color, for ages 4 to 8, one picture per page.",
+  "alt": "Space coloring page for kids: jupiter with its great red spot storm, with the fact: A giant storm on Jupiter is bigger than Earth.",
+  "link": "SPACE_LINK",
+  "board": "Kids Coloring Books \u2014 Hala Coloring Adventures"
+ },
+ {
+  "id": "space_9",
+  "book": "space",
+  "kind": "page",
+  "title": "Galaxy Coloring Page for Kids",
+  "desc": "A galaxy is a huge group of gas, dust and billions of stars. Every picture in our Space Coloring Book for Kids comes with a real space fact like this one: 50 planets, rockets and astronauts to color, for ages 4 to 8, one picture per page.",
+  "alt": "Space coloring page for kids: a spiral galaxy full of stars, with the fact: A galaxy is a huge group of gas, dust and billions of stars.",
+  "link": "SPACE_LINK",
+  "board": "Kids Coloring Books \u2014 Hala Coloring Adventures"
+ },
+ {
+  "id": "space_cover",
+  "book": "space",
+  "kind": "cover",
+  "title": "Space Coloring Book for Kids with Real Space Facts",
+  "desc": "A space coloring book for kids ages 4 to 8: 50 planets, rockets, astronauts and galaxies to color, each with a real space fact kids can read with you. One picture per page, a fun screen-free gift for little space explorers.",
+  "alt": "Cover of the Space Coloring Book for Kids with Real Space Facts by Hala Creative House.",
+  "link": "SPACE_LINK",
+  "board": "Kids Coloring Books \u2014 Hala Coloring Adventures"
+ }
+]
